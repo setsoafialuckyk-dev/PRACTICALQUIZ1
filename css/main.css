@@ -1,0 +1,82 @@
+/* CSS Document */
+body{
+   background-color: #656868; 
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.any {
+    width: 640px;
+    margin: 30px auto;
+    border: 4px solid, #f4f4ee;
+}
+.whatever{
+    height: 140px;
+    padding-top: 30px;
+    padding-left:20px;
+    background-image: url("../img/header.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.whatever h1{color:  #FCF8E3;
+    letter-spacing: 15px;
+    margin-bottom: 0px;
+    font-size: 12px;
+}
+.whatever p{color: #E2D179;
+    margin-top: 0px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+}
+
+.main{width: 640px;
+    background-image: url("../img/page_bg.jpg") ;
+    display:flex;
+}
+
+.kay{
+    padding-left: 10px;
+    width: 480px;
+}
+
+.kay h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #A0410D;
+}
+
+.kay p{
+    font-size: 12px;
+    padding-right: 10px;
+}
+
+.kobby{
+    width: 160px;
+}
+
+.kobby h3{
+    background-color:#595438;
+    margin: 10px;
+    padding: 10px 10px;
+    color: #FCF8E3;
+}
+
+.kobby p{
+    padding: 12px;
+
+}
+.kobby ul li{
+    margin-bottom: 12px;
+    font-size: 12px;
+    list-style: square;
+}
+
+.last{
+    height: 70px;
+    background-image:url("../img/footer_bg.jpg");
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    
+    
+    
+}
